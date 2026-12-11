@@ -1,0 +1,49 @@
+/* ── Global ──────────────────────────────────────────────────── */
+body { font-family: 'Segoe UI', sans-serif; background: #f8f9fa; }
+
+/* ── Sidebar ─────────────────────────────────────────────────── */
+.sidebar .nav-link { color: #333; border-radius: 6px; margin-bottom: 2px; padding: 8px 12px; }
+.sidebar .nav-link:hover { background: #e9ecef; }
+.sidebar .nav-link.active { background: #0d6efd; color: #fff; }
+.sidebar .nav-link i { margin-right: 6px; }
+
+/* ── Card ujian ──────────────────────────────────────────────── */
+.card-hover:hover { box-shadow: 0 4px 16px rgba(0,0,0,.12); transform: translateY(-2px); transition: .2s; }
+
+/* ── Status badge peserta ────────────────────────────────────── */
+.badge-hijau  { background: #198754; color:#fff; }
+.badge-kuning { background: #ffc107; color:#000; }
+.badge-merah  { background: #dc3545; color:#fff; }
+.badge-selesai{ background: #0dcaf0; color:#000; }
+
+/* ── Monitor row ─────────────────────────────────────────────── */
+tr.status-hijau  td:first-child { border-left: 4px solid #198754; }
+tr.status-kuning td:first-child { border-left: 4px solid #ffc107; }
+tr.status-merah  td:first-child { border-left: 4px solid #dc3545; }
+tr.status-selesai td:first-child{ border-left: 4px solid #0dcaf0; }
+
+/* ── Timer ujian ─────────────────────────────────────────────── */
+#timer-box { font-size: 1.6rem; font-weight: 700; letter-spacing: 2px; }
+#timer-box.warning { color: #dc3545; animation: blink .8s step-end infinite; }
+@keyframes blink { 50% { opacity: .4; } }
+
+/* ── Navigasi soal ───────────────────────────────────────────── */
+.btn-soal {
+  width: 36px; height: 36px; padding: 0; font-size: .8rem;
+  border: 1px solid #dee2e6; border-radius: 4px; background: #fff;
+}
+.btn-soal.dijawab  { background: #198754; color: #fff; border-color: #198754; }
+.btn-soal.aktif    { border: 2px solid #0d6efd; }
+
+/* ── Banner peringatan peserta ───────────────────────────────── */
+.banner-kuning { background: #fff3cd; border-left: 5px solid #ffc107; padding: 12px 16px; border-radius: 4px; }
+.banner-merah  { background: #f8d7da; border-left: 5px solid #dc3545; padding: 12px 16px; border-radius: 4px; }
+
+/* ── Notifikasi popup ────────────────────────────────────────── */
+#notif-container { position: fixed; bottom: 20px; right: 20px; z-index: 9999; width: 320px; }
+.notif-item { animation: slideIn .3s ease; }
+@keyframes slideIn { from { opacity:0; transform: translateX(50px); } to { opacity:1; transform: translateX(0); } }
+
+/* ── Login page ──────────────────────────────────────────────── */
+.login-wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+.login-card { width: 100%; max-width: 420px; }
